@@ -105,10 +105,10 @@ export default function BeforeAfterSlider() {
       {/* Absolute overlay Title */}
       <div className="absolute top-12 md:top-24 left-1/2 -translate-x-1/2 text-center pointer-events-none z-30 mix-blend-difference">
         <h2 
-          className="text-4xl md:text-6xl text-white font-playfair tracking-tighter"
+          className="text-4xl md:text-5xl text-white font-playfair tracking-tight drop-shadow-lg"
           style={{ fontFamily: 'var(--font-playfair)' }}
         >
-          The Transformation
+          See the transformation we deliver
         </h2>
       </div>
 

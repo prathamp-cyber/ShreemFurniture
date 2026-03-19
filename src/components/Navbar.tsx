@@ -6,10 +6,12 @@ import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const NAV_LINKS = [
-  { name: 'Collections', href: '#collections' },
-  { name: 'Commercial', href: '#commercial' },
-  { name: 'Hospitality', href: '#hospitality' },
-  { name: 'Materials', href: '#materials' },
+  { name: 'Home', href: '/' },
+  { name: 'Projects', href: '/projects' },
+  { name: 'Services', href: '/services' },
+  { name: 'Materials', href: '/materials' },
+  { name: 'About', href: '/about' },
+  { name: 'Contact', href: '/contact' },
 ];
 
 export default function Navbar() {
@@ -54,7 +56,7 @@ export default function Navbar() {
         {/* CTA & Mobile Toggle */}
         <div className="flex items-center gap-4">
           <Link
-            href="#quote"
+            href="/contact"
             className="hidden md:inline-flex items-center justify-center px-6 py-2.5 text-sm font-medium text-background bg-white hover:bg-white/90 transition-colors rounded-full"
           >
             Get a Quote
@@ -102,7 +104,7 @@ export default function Navbar() {
                 </Link>
               ))}
               <Link
-                href="#quote"
+                href="/contact"
                 onClick={() => setMobileMenuOpen(false)}
                 className="mt-6 inline-flex items-center justify-center px-6 py-4 text-base font-medium text-background bg-white rounded-full w-max"
               >
